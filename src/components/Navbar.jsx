@@ -76,7 +76,9 @@ export default function Navbar() {
                         <Dropdown
                             label="Labs"
                             links={[
-                                {to: "/labs", label: "Lab 1"},
+                                {to: "/labs/#individual-labs", label: "Lab 1 & Lab 2"},
+                                {to: "/labs/#lab2-section3", label: "Lab 2 Section 3"},
+                                {to: "/labs/#wiki", label: "Wiki"},
                             ]}
                         />
                     </li>
