@@ -42,6 +42,7 @@ const members = [
             { id: 'draft-3', label: 'Lab 1 Draft 3', src: previewUrl('1TVepVngOEQ9LkWp9djDYi1FmzW9RG_HS') },
             { id: 'version-1', label: 'Lab 1 Version 1', src: drivePreviewUrl('1fE5wGBv5nEa9nlN7NaEIu_8fMNDTgZ65') },
             { id: 'lab2', label: 'Lab 2', src: previewUrl('1bBfkactMU-pqoJXHsBHgprZQfEbqUjHH') },
+            { id: 'lab2-v2', label: 'Lab 2 Version 2', src: previewUrl('1EFOIh4yjJRe5ebtSxybYLcWpMrIQUp4R') },
         ],
     },
     {
